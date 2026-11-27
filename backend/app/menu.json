@@ -1,0 +1,258 @@
+[
+  {
+    "category": "Biryani",
+    "name": "Hyderabadi dum biryani",
+    "price": 32900,
+    "veg": false,
+    "image": "/images/hyderabadi_biryani.webp",
+    "description": "Chicken on the bone, fragrant basmati and browned onions, slow-steamed under a sealed lid."
+  },
+  {
+    "category": "South Indian",
+    "name": "Benne masala dosa",
+    "price": 14900,
+    "veg": true,
+    "image": "/images/masala_dosa.webp",
+    "description": "A butter-crisp dosa folded around mustard-tempered potatoes, served with coconut chutney."
+  },
+  {
+    "category": "Pizza",
+    "name": "Basil Margherita",
+    "price": 28900,
+    "veg": true,
+    "image": "/images/pizza_margherita.webp",
+    "description": "Blistered sourdough, crushed tomato, fresh mozzarella and a scattering of sweet basil."
+  },
+  {
+    "category": "Desserts",
+    "name": "Saffron ras malai",
+    "price": 13900,
+    "veg": true,
+    "image": "/images/ras_malai.webp",
+    "description": "Soft chenna dumplings in chilled saffron milk, finished with slivered pistachios."
+  },
+  {
+    "category": "Biryani",
+    "name": "Old City chicken biryani",
+    "price": 29900,
+    "veg": false,
+    "image": "/images/biryani.webp",
+    "description": "Spiced chicken and long-grain rice with mint raita and our house salan."
+  },
+  {
+    "category": "Biryani",
+    "name": "Pepper chicken biryani",
+    "price": 31900,
+    "veg": false,
+    "image": "/images/hyderabadi_biryani.webp",
+    "description": "Cracked black pepper, roasted onions and tender chicken layered with aromatic rice."
+  },
+  {
+    "category": "Biryani",
+    "name": "Murgh biryani for two",
+    "price": 56900,
+    "veg": false,
+    "image": "/images/biryani.webp",
+    "description": "A sharing portion of our slow-cooked chicken biryani with extra raita."
+  },
+  {
+    "category": "Burgers",
+    "name": "Garden patty burger",
+    "price": 19900,
+    "veg": true,
+    "image": "/images/veggie_burger.webp",
+    "description": "A griddled vegetable patty, crisp lettuce and chilli mayo in a toasted bun."
+  },
+  {
+    "category": "Burgers",
+    "name": "Classic cheeseburger",
+    "price": 24900,
+    "veg": false,
+    "image": "/images/cheeseburger.webp",
+    "description": "A seared meat patty, melted cheddar and house relish on sesame brioche."
+  },
+  {
+    "category": "Burgers",
+    "name": "Bombay vada pav",
+    "price": 8900,
+    "veg": true,
+    "image": "/images/vada_pav.webp",
+    "description": "Golden potato vada in a soft pav with dry garlic chutney and a green chilli."
+  },
+  {
+    "category": "Burgers",
+    "name": "Herb chicken sandwich",
+    "price": 21900,
+    "veg": false,
+    "image": "/images/chicken_sandwich.webp",
+    "description": "Sliced roast chicken, greens and lemon dressing on brown bread."
+  },
+  {
+    "category": "Chinese",
+    "name": "Wok-tossed chow mein",
+    "price": 20900,
+    "veg": true,
+    "image": "/images/chow_mein.webp",
+    "description": "Springy noodles tossed over high heat with shredded cabbage and spring onion."
+  },
+  {
+    "category": "Chinese",
+    "name": "Egg fried rice",
+    "price": 19900,
+    "veg": false,
+    "image": "/images/fried_rice.webp",
+    "description": "Wok-fried rice, ribbons of egg and crunchy vegetables with light soy."
+  },
+  {
+    "category": "Chinese",
+    "name": "Gobi Manchurian",
+    "price": 19500,
+    "veg": true,
+    "image": "/images/manchurian.webp",
+    "description": "Crisp cauliflower florets tossed in a sticky ginger, garlic and chilli glaze."
+  },
+  {
+    "category": "Chinese",
+    "name": "Vegetable spring rolls",
+    "price": 16900,
+    "veg": true,
+    "image": "/images/spring_roll.webp",
+    "description": "Hand-rolled pastry filled with cabbage and carrot, served with sweet chilli sauce."
+  },
+  {
+    "category": "Pizza",
+    "name": "Neapolitan cheese pizza",
+    "price": 33900,
+    "veg": true,
+    "image": "/images/neapolitan_pizza.webp",
+    "description": "A charred, airy rim with a bright tomato centre and creamy mozzarella."
+  },
+  {
+    "category": "Pizza",
+    "name": "Mushroom capricciosa",
+    "price": 37900,
+    "veg": false,
+    "image": "/images/pizza_capricciosa.webp",
+    "description": "A thin base topped with mushrooms, ham, olives and mozzarella."
+  },
+  {
+    "category": "Pizza",
+    "name": "Sicilian tomato slice",
+    "price": 18900,
+    "veg": true,
+    "image": "/images/sicilian_pizza.webp",
+    "description": "A thick square slice with slow-simmered tomato, oregano and olive oil."
+  },
+  {
+    "category": "Desserts",
+    "name": "Rose gulab jamun",
+    "price": 9900,
+    "veg": true,
+    "image": "/images/gulab_jamun.webp",
+    "description": "Warm, soft milk dumplings steeped in cardamom and rose syrup."
+  },
+  {
+    "category": "Desserts",
+    "name": "Matka kulfi",
+    "price": 11900,
+    "veg": true,
+    "image": "/images/kulfi.webp",
+    "description": "Slow-reduced milk frozen with pistachio and served in a clay pot."
+  },
+  {
+    "category": "Desserts",
+    "name": "Gajar ka halwa",
+    "price": 12900,
+    "veg": true,
+    "image": "/images/gajar_ka_halwa.webp",
+    "description": "Grated carrot cooked down with milk and ghee, topped with cashews."
+  },
+  {
+    "category": "Desserts",
+    "name": "Saffron jalebi",
+    "price": 8900,
+    "veg": true,
+    "image": "/images/jalebi.webp",
+    "description": "Thin, crisp spirals dipped in fragrant saffron syrup."
+  },
+  {
+    "category": "Beverages",
+    "name": "Masala chai",
+    "price": 5900,
+    "veg": true,
+    "image": "/images/masala_chai.webp",
+    "description": "Strong Assam tea simmered with fresh ginger, cardamom and milk."
+  },
+  {
+    "category": "Beverages",
+    "name": "Spiced chaas",
+    "price": 6900,
+    "veg": true,
+    "image": "/images/chaas.webp",
+    "description": "Cold cultured buttermilk whisked with cumin and coriander."
+  },
+  {
+    "category": "Beverages",
+    "name": "Rose falooda",
+    "price": 15900,
+    "veg": true,
+    "image": "/images/falooda.webp",
+    "description": "Rose milk with basil seeds, fine vermicelli and a scoop of ice cream."
+  },
+  {
+    "category": "Beverages",
+    "name": "South Indian filter coffee",
+    "price": 7900,
+    "veg": true,
+    "image": "/images/filter_coffee.webp",
+    "description": "Fresh coffee decoction, hot milk and a frothy finish."
+  },
+  {
+    "category": "South Indian",
+    "name": "Onion uttapam",
+    "price": 13900,
+    "veg": true,
+    "image": "/images/uttapam.webp",
+    "description": "A soft rice pancake topped with onions, green chilli and curry leaves."
+  },
+  {
+    "category": "South Indian",
+    "name": "Ven pongal",
+    "price": 12900,
+    "veg": true,
+    "image": "/images/pongal.webp",
+    "description": "Rice and moong dal with ghee, black pepper, cumin and cashews."
+  },
+  {
+    "category": "South Indian",
+    "name": "Ghee roast masala dosa",
+    "price": 15900,
+    "veg": true,
+    "image": "/images/masala_dosa.webp",
+    "description": "A golden dosa brushed with ghee and filled with spiced potato."
+  },
+  {
+    "category": "Desserts",
+    "name": "Mysore pak",
+    "price": 10900,
+    "veg": true,
+    "image": "/images/mysore_pak.webp",
+    "description": "Chickpea flour, ghee and sugar cooked into a tender, crumbly sweet."
+  },
+  {
+    "category": "Chinese",
+    "name": "Chilli garlic noodles",
+    "price": 22900,
+    "veg": true,
+    "image": "/images/chow_mein.webp",
+    "description": "Noodles tossed with toasted garlic, chilli flakes and shredded greens."
+  },
+  {
+    "category": "Beverages",
+    "name": "Ginger cardamom chai",
+    "price": 6500,
+    "veg": true,
+    "image": "/images/masala_chai.webp",
+    "description": "Fresh ginger and crushed green cardamom brewed with tea and milk."
+  }
+]
